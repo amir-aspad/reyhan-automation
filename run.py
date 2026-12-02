@@ -1,4 +1,4 @@
-from resources.gui.application import Application
+from resources.gui.main_window import Application
 
 
 if __name__ == "__main__":
